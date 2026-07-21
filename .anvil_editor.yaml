@@ -1,0 +1,10 @@
+unique_ids:
+  assets:
+    theme.css: IJKAL6PLL5JSPAMLQNUDPUW74FGN3NKV
+  forms:
+    Form1: MXWZBSBRYIJJCZCMDJF7F4BAJF2OUWTI
+    Layouts.BaseLayout: MXDFMKAOZIUWNVLXRTIEVJO2BK7JN2UW
+  modules:
+    Layouts: VHIYCCQORDGMRJ74J2VTEF64MVOSBEDL
+  scripts: {}
+  server_modules: {}
